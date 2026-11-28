@@ -1,2 +1,2 @@
 # pairs-trading-ko-pep
-Pairs trading Coca-Cola / Pepsi en Python : cointégration, z-score, backtest hors échantillon et analyse de la rupture de 2024.
+Ce projet m'a appris qu'une relation passée n'est pas garantie dans le futur : KO et PEP ont évolué ensemble pendant six ans, puis la relation a cassé en 2024, alors que le pairs trading repose entièrement sur cette stabilité. J'ai aussi compris le piège de la sur-optimisation : en comparant les paramètres, j'ai d'abord choisi celui qui marchait le mieux sur la période de test, avant de réaliser que c'était tricher. La meilleure combinaison in-sample donnait en fait le pire résultat hors échantillon.
